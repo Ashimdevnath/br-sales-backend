@@ -1,8 +1,8 @@
 FROM node:22-bookworm-slim
 
 # pg_dump must match (or be newer than) the Railway Postgres major version.
-# Change PG_VERSION if your database is not 17.
-ARG PG_VERSION=17
+# Change PG_VERSION if your database is not 18.
+ARG PG_VERSION=18
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends ca-certificates curl gnupg openssl \
